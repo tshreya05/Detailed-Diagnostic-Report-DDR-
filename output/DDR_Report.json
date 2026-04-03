@@ -1,0 +1,121 @@
+[
+  {
+    "area": "Hall",
+    "inspection_observation": [
+      "Negative side Hall wall dampness"
+    ],
+    "negative_side": "Negative side Hall wall dampness",
+    "thermal_data": "Not Available",
+    "temperature_difference": "Not Available",
+    "images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Hall\\Screenshot 2026-04-03 163429.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Hall\\Screenshot 2026-04-03 163437.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Hall\\Screenshot 2026-04-03 163504.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Hall\\Screenshot 2026-04-03 163509.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Hall\\Screenshot 2026-04-03 163514.png"
+    ],
+    "thermal_images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\thermal\\Hall\\Screenshot 2026-04-03 164240.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\thermal\\Hall\\Screenshot 2026-04-03 164329.png"
+    ],
+    "conflict": "No conflict detected.",
+    "probable_root_cause": "1) Prominent blue thermal region indicates possible cold/moisture intrusion. 2) Potential insulation or thermal envelope failure.",
+    "severity": "HIGH",
+    "severity_reasoning": "Clear blue thermal anomaly found in image evidence.",
+    "recommended_action": "1) Immediate thermal re-survey and moisture inspection. 2) Repair insulation/penetration and verify dryness after works."
+  },
+  {
+    "area": "Common Bathroom",
+    "inspection_observation": [
+      "Negative side: Common Bathroom Ceiling"
+    ],
+    "negative_side": "Negative side: Common Bathroom Ceiling",
+    "thermal_data": "Not Available",
+    "temperature_difference": "Not Available",
+    "images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\C_bathroom\\Screenshot 2026-04-03 163536.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\C_bathroom\\Screenshot 2026-04-03 163542.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\C_bathroom\\Screenshot 2026-04-03 163549.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\C_bathroom\\Screenshot 2026-04-03 163554.png"
+    ],
+    "thermal_images": [
+      "Not Available"
+    ],
+    "conflict": "No conflict detected.",
+    "probable_root_cause": "General wear and environmental exposure.",
+    "severity": "LOW",
+    "severity_reasoning": "Minor or unclear indicators.",
+    "recommended_action": "Monitor and perform routine maintenance."
+  },
+  {
+    "area": "Master Bedroom",
+    "inspection_observation": [
+      "Negative side: Master bedroom Skirting level"
+    ],
+    "negative_side": "Negative side: Master bedroom Skirting level",
+    "thermal_data": "Not Available",
+    "temperature_difference": "Not Available",
+    "images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Master_Bedroom\\Screenshot 2026-04-03 163618.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Master_Bedroom\\Screenshot 2026-04-03 163623.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Master_Bedroom\\Screenshot 2026-04-03 163631.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Master_Bedroom\\Screenshot 2026-04-03 163636.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Master_Bedroom\\Screenshot 2026-04-03 163640.png"
+    ],
+    "thermal_images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\thermal\\Master_Bedroom\\Screenshot 2026-04-03 164418.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\thermal\\Master_Bedroom\\Screenshot 2026-04-03 164424.png"
+    ],
+    "conflict": "No conflict detected.",
+    "probable_root_cause": "General wear and environmental exposure.",
+    "severity": "LOW",
+    "severity_reasoning": "Minor or unclear indicators.",
+    "recommended_action": "Monitor and perform routine maintenance."
+  },
+  {
+    "area": "Kitchen",
+    "inspection_observation": [
+      "Negative side: Kitchen Skirting level"
+    ],
+    "negative_side": "Negative side: Kitchen Skirting level",
+    "thermal_data": "Not Available",
+    "temperature_difference": "Not Available",
+    "images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Kitchen\\Screenshot 2026-04-03 163645.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Kitchen\\Screenshot 2026-04-03 163721.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\Kitchen\\Screenshot 2026-04-03 163725.png"
+    ],
+    "thermal_images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\thermal\\Kitchen\\Screenshot 2026-04-03 164538.png"
+    ],
+    "conflict": "No conflict detected.",
+    "probable_root_cause": "General wear and environmental exposure.",
+    "severity": "LOW",
+    "severity_reasoning": "Minor or unclear indicators.",
+    "recommended_action": "Monitor and perform routine maintenance."
+  },
+  {
+    "area": "Master Bathroom",
+    "inspection_observation": [
+      "Dampness"
+    ],
+    "negative_side": "Dampness",
+    "thermal_data": "Not Available",
+    "temperature_difference": "Not Available",
+    "images": [
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\MB_Bathroom\\Screenshot 2026-04-03 163949.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\MB_Bathroom\\Screenshot 2026-04-03 163953.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\MB_Bathroom\\Screenshot 2026-04-03 163957.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\MB_Bathroom\\Screenshot 2026-04-03 164001.png",
+      "C:\\Users\\Shreya Tiwari\\Desktop\\UR\\data\\images\\inspection\\MB_Bathroom\\Screenshot 2026-04-03 164006.png"
+    ],
+    "thermal_images": [
+      "Not Available"
+    ],
+    "conflict": "No conflict detected.",
+    "probable_root_cause": "1) Possible moisture ingress from nearby plumbing or seepage. 2) Condensation risk due to temperature differentials.",
+    "severity": "MEDIUM",
+    "severity_reasoning": "Moisture-related indicators found.",
+    "recommended_action": "1) Perform moisture meter validation and seal affected surfaces. 2) Improve ventilation and thermal insulation."
+  }
+]

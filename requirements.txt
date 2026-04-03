@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+PyMuPDF
+pdfplumber
+Pillow
+sentence-transformers
+faiss-cpu
+openai
+fpdf2
+streamlit
+langchain
